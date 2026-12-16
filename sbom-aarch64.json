@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-14T00:03:19Z",
+  "generated": "2026-12-16T11:07:18Z",
   "image": "cloudflared",
   "tags": {
     "pkg-aarch64": {
-      "app_version": "2026.10.7_1",
+      "app_version": "2026.10.7_2",
       "arch": "aarch64",
-      "generated": "2026-12-14T00:01:32Z",
+      "generated": "2026-12-16T11:04:40Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -259,7 +259,7 @@
               "APACHE20"
             ],
             "name": "cloudflared",
-            "version": "2026.10.7_1"
+            "version": "2026.10.7_2"
           },
           {
             "licenses": [
@@ -631,7 +631,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           },
           {
             "name": "zombiezen.com/go/capnproto2",
@@ -663,7 +663,7 @@
     "pkg-latest-aarch64": {
       "app_version": "2026.10.7_1",
       "arch": "aarch64",
-      "generated": "2026-12-14T00:01:37Z",
+      "generated": "2026-12-16T11:04:44Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
