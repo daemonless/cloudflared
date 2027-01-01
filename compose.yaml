@@ -3,7 +3,7 @@ name: cloudflared
 x-daemonless:
   title: "Cloudflared"
   icon: ":simple-cloudflare:"
-  category: "Infrastructure"
+  category: "Networking"
   description: "Tunneling daemon that proxies any local webserver through the Cloudflare network without DNS records or firewall changes."
   upstream_url: "https://github.com/cloudflare/cloudflared"
   web_url: "https://developers.cloudflare.com/cloudflare-one/connections/connect-apps"
